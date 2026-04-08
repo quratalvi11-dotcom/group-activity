@@ -1,0 +1,5 @@
+Library: City Library
+Location: Main Street, Block 5
+Total Books: 520
+Opening Hours: 9am - 9pm (Weekdays), 7am - 10pm (Weekends)
+Contact: 051-1234567
